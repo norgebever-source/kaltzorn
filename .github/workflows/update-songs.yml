@@ -1,7 +1,5 @@
 name: Songs aktualisieren (neueste Spotify-Veröffentlichung zuerst)
 on:
-  schedule:
-    - cron: "17 5 * * *"
   workflow_dispatch:
 permissions:
   contents: write
